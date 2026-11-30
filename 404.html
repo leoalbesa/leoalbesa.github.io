@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FingerLab</title>
+<script>
+  // The app moved from /progressor-tracker/ to /fingerlab/. Send old links (and installed shortcuts) to the new address.
+  (function () {
+    var p = location.pathname;
+    if (/^\/progressor-tracker(\/|$)/.test(p)) {
+      location.replace('/fingerlab/' + p.replace(/^\/progressor-tracker\/?/, '') + location.search + location.hash);
+    }
+  })();
+</script>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:520px;margin:15vh auto;padding:0 20px;color:#1f2937;line-height:1.5}a{color:#2563eb}</style>
+</head>
+<body>
+<h1>FingerLab</h1>
+<p>Esta página no existe. La app está en <a href="/fingerlab/">leoalbesa.github.io/fingerlab</a>.</p>
+<p>This page doesn't exist. The app is at <a href="/fingerlab/">leoalbesa.github.io/fingerlab</a>.</p>
+</body>
+</html>
